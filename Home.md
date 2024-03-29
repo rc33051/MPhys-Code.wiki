@@ -1,10 +1,13 @@
 # The Zeta Function and Lattice QCD
 
+## Introduction
 
-## Introduction and Overview
+This document is a short summary of the background and principles of my Physics Master's project in computational/theoretical nuclear physics titled: "Expanding Relations between Finite-Volume Energies and Scattering Amplitudes about the Unitarity Point", which should hopefully engage and excite a general physics-interested audience. 
+
+## Background
 
 
-Quantum Chromodynamics is the theory of the strong nuclear force, which is governing interactions of particles in the atomic nucleus and is one of the four fundamental forces of nature. Since nuclear particles are very small and light [citation needed] a suitable theory of their interaction must incorporate both Einstein’s theory of special relativity (they move really fast) and quantum mechanics (they are really small).  (QFT stuff), which is the wider framework in which QCD is formulated
+Quantum Chromodynamics (QCD) is the theory of the strong nuclear force, which is governing interactions of particles in the atomic nucleus and is one of the four fundamental forces of nature. Since nuclear particles are very small and light [citation needed] a suitable theory of their interaction must incorporate both Einstein’s theory of special relativity (they move really fast) and quantum mechanics (they are really small).  (QFT stuff), which is the wider framework in which QCD is formulated
 
 In practice, any successful scientific theory must make predictions, which in the case of QCD are tested in particle accelerators like CERN in Geneva, Switzerland. The quantity checked in experiments at particle accelerators are generally probabilities of certain events occurring, for example the probability that two particles (say protons) scatter off each other, ie. that they collide and then spread out. This probability is known as the "cross section" of the event,  and it is usually obtained from something called the scattering amplitude. The predicitions of quantum field theories are these amplitudes, which can then be tested at the particle accelerators. 
 
@@ -55,9 +58,7 @@ In this image, the dashed, black lines mark the asymptotes of the function (wher
 Crucially, we notice that the asymptotes in Zeta arise because of its denominator. When $q^2$ is close to a value of $\Gamma^2$, then the magnitude of the fraction becomes very large; we have an asymptote at $\Gamma^2 = q^2$. Since $\Gamma$ could be seen as a transformation of the underlying grid, we can thus recognise that each point in the shifted gird generates an asymptote!
 
 
-## The Unitary Points
-
-Although it is relatively simple to find the asymptotes of Zeta, the zeros of the function cannot be found in a straightforward way; they are searched for numerically. An important part of this project was to find these unitary points to high precisions in $q^2$. 
+## Experiencing Zeta
 
 In the videos below, you can find an auditory representation of the zeros and the asymptotes of the zeta function, for the same values as before. Asymptotes are represented as a high note (beep of frequency 880 Hz), Zeros as a low note (beep of frequency 440 Hz). Each video contains the first 20 zeros of the zeta function, the audio plays back at roughly one unit of $q^2$ per second. 
 
@@ -95,7 +96,18 @@ https://github.com/rc33051/MPhys-Code/assets/31829206/f08b57cf-07d4-4369-9ef2-3d
 Even though we hear the same amount of 'beeps' in each video, they vary in length from 8-22 seconds. Especially for $\vec d=[0,1,1]$ we see that the asymptotes are bunched up, and arranged rather chaotically, especially compared to $\vec d = [0,0,0], [1,1,1]$. The reason for this is that $\vec d = [0,1,1]$ it squishes the underlying grid in an 'awkward' direction, such that points which for $\vec d = 0$ lead to the same asymptote spread out and generate others. 
 
 
+## Expanding about the Unitary Point
 
+We already know that Zeta is zero at the unitary point. However, what happens when we are very close? Well, obviously we will in most cases (see the graphs above) still be close to 0. We can be more accurate than that, if the function rises at the unitary point (which it generally does) then we know if we are a little to the left of the unitary point, we expect to see a positive value, and if are are a little to the right, we expect to see a negative one. This notion is related to the important concept in physics known as a Taylor expansion: If we know the vale of a function at some point and we also know its derivatives, then we can approximate this functio increasingly well.
+
+However, up to now we have not considered the other terms in the Lüscher Quantisation, which in the end is the equation we want to solve.  $q \cot \delta$ and $\gamma$ also depend on $q^2$ so we need to expand them as well. We can then, after collecting the terms with the same order of error, find estimates of the change of the quantisation conditions. This process of successively expanding each term in the equation is known as applying perturbation theory. 
+
+To successfully apply perturbation theory about the unitary point, we also need precise values of the unitary points. There is only a numerical approach to this, and in my project I found the zeros depicted above to a precision 7 decimal places. 
+Additionally, since we need to expand zeta to do perturbation theory, I also had to find the value of the derivatives to high precision at those unitary points, and found a general expression for an arbitrary number of derivatives along the way.
+
+## Conclusion
+
+So, these are roughly the contents of my dissertation. It sits at the intersection of theoretical/computational nuclear physics and the experiment and gives 
 ## Appendix: Some more equations
 
 
