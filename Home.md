@@ -1,19 +1,5 @@
 # The Zeta Function and Lattice QCD
 
-<!--ts-->
-* [The Zeta Function and Lattice QCD](#the-zeta-function-and-lattice-qcd)
-   * [Introduction and Overview](#introduction-and-overview)
-   * [Why QCD is difficult](#why-qcd-is-difficult)
-   * [The Magic of the Quantisation Codition](#the-magic-of-the-quantisation-codition)
-   * [What is Zeta?](#what-is-zeta)
-   * [The Unitary Points](#the-unitary-points)
-   * [Appendix: Some more equations](#appendix-some-more-equations)
-
-<!-- Created by https://github.com/ekalinin/github-markdown-toc -->
-<!-- Added by: ericrechberger, at: Fri Mar 29 08:50:24 GMT 2024 -->
-
-<!--te-->
-
 
 ## Introduction and Overview
 
@@ -62,10 +48,7 @@ This function is quite complitcated, describing what each varible does, though i
 
 The function takes a beatiful form when we graph Zeta vs. the $q^2$.
 
-![alt text](PublicSummary/zeta_stuff.png)
-
-
-
+![zeta](https://github.com/rc33051/MPhys-Code/assets/31829206/ab9eaa6f-711a-434c-ad40-a3d62fae41ee)
 
 
 In this image, we picked four different values for the total momentum $\vec d$. For $\vec d = 0$ we have the unshifted, original function and it takes a very simple form. For other values of $\vec d$ we see that the asymptotes (where the function shoots off the image) that represent the non-interacting points are shifted quite chaotically. This comes from the fact that the lattice itself is shifted in these cases. 
@@ -73,41 +56,43 @@ On the graph, the dashed, black lines mark the asymptotes of the function and th
 
 ## The Unitary Points
 
-Although it is relatively simple to find the as
+Although it is relatively simple to find the asymptotes of Zeta, the zeros of the function cannot be found in a straightforward way; they are searched for numerically. An important part of this project was to find these unitary points to high precisions in $q^2$. 
 
-https://github.com/rc33051/MPhys-Code/assets/31829206/8c24345d-7ef4-4252-91c9-c3a4470e8512
-
-ymptotes of Zeta, the zeros of the function have to be found 
-
+In the videos below, you can find an auditory representation of the zeros and the asymptotes of the zeta function, for the same values as before. Asymptotes are represented as a high note (beep of frequency 880 Hz), Zeros as a low note (beep of frequency 440 Hz). Each video contains the first 20 zeros of the zeta function, the audio plays back at roughly one unit of $q^2$ per second. 
 
 For $\vec{d} = [0,0,0]$:
 
-<audio controls>
-  <source src='PublicSummary/d000.mp3'type="audio/mpeg">
-  Your browser does not support the audio element.
-</audio>
+
+https://github.com/rc33051/MPhys-Code/assets/31829206/6dae3ac1-5367-4ac2-9d2b-6b378d430fe6
 
 
 For $\vec{d} = [0,0,1]$:
 
-<audio controls>
-  <source src='PublicSummary/d001.mp3'type="audio/mpeg">
-  Your browser does not support the audio element.
-</audio>
+
+
+https://github.com/rc33051/MPhys-Code/assets/31829206/186d8ad2-8c59-43d4-b15e-695d31a4bdaa
+
+
 
 For $\vec{d} = [0,1,1]$:
 
-<audio controls>
-  <source src='PublicSummary/d011.mp3'type="audio/mpeg">
-  Your browser does not support the audio element.
-</audio>
+
+
+https://github.com/rc33051/MPhys-Code/assets/31829206/73b3fe16-7fac-42d0-916e-b2ab1d84f4e7
+
+
+
+
 
 For $\vec{d} = [1,1,1]$:
 
-<audio controls>
-  <source src='PublicSummary/d111.mp3'type="audio/mpeg">
-  Your browser does not support the audio element.
-</audio>
+
+
+https://github.com/rc33051/MPhys-Code/assets/31829206/f08b57cf-07d4-4369-9ef2-3dcf5a6e5310
+
+
+Even though we hear the same amount of 'beeps' in each video, they vary in length from 8-22 seconds. Especially for $\vec d=[0,1,1]$ can thus conclude that the asymptotes are bunched up.
+
 
 
 
