@@ -126,20 +126,6 @@ $$
 $$
 
 And finally:
-$$
-\Gamma^2(\vec r \vert q^2, \vec d, mL)\equiv \frac{1}{\gamma(q, \vec d, mL)^2}\left(\! \frac{\vec r \cdot \vec d}{\vert \vec d \vert}  + \frac{\vert \vec d \vert}{2}\right)^2 + \bigg( \vec r - \frac{\vec r \cdot \vec d}{  \vert \vec d \vert^2} \, \vec d \bigg  ) \,,
-$$
+$$\Gamma^2(\vec{r} \vert q^2, \vec{d}, mL)\equiv \frac{1}{\gamma(q, \vec{d}, mL)^2}\left(\! \frac{\vec{r} \cdot \vec{d}}{\vert \vec{d} \vert}  + \frac{\vert \vec{d} \vert}{2}\right)^2 + \bigg( \vec r - \frac{\vec{r} \cdot \vec d}{  \vert \vec{d} \vert^2} \, \vec{d} \bigg  ) \,,$$
 
 This transform reduces to $\vert \vec r \vert^2$ if $\vec d = 0$. 
-
-
-The Zeta function, repeating the function from the main section, is defined as:
-
-
-$$
- Z^{\vec{d}}(q^2, mL) = \frac{1}{\sqrt{4\pi}}
-\, \lim_{\alpha \to 0^+} \,  \left ( \sum_{\vec{r} \in \mathbb Z ^3}  - \; \mathcal{P}  \int {d}^3 \vec{r} \right ) \frac{e^{-\alpha \left( \Gamma^2(\vec r \vert q^2, \vec d, mL) - x \right)}}{\Gamma^2(\vec r \vert q^2, \vec d, mL) - x} \;,
-$$
-
-
-We are summing over a variable called $\vec r$, which represents a vector from some origin to each vertex in a grid. The $\mathcal P $ in front of the integral indicates that we need to compute it using the "Cauchy principal Value prescription" in a unique way. The variable $\alpha$ and the integral need to be in the above expression since the function would never settle at a single value. 
