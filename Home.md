@@ -91,8 +91,7 @@ For $\vec{d} = [1,1,1]$:
 https://github.com/rc33051/MPhys-Code/assets/31829206/f08b57cf-07d4-4369-9ef2-3dcf5a6e5310
 
 
-Even though we hear the same amount of 'beeps' in each video, they vary in length from 8-22 seconds. Especially for $\vec d=[0,1,1]$ can thus conclude that the asymptotes are bunched up.
-
+Even though we hear the same amount of 'beeps' in each video, they vary in length from 8-22 seconds. Especially for $\vec d=[0,1,1]$ we conclude that the asymptotes are bunched up, and arranged rather chaotically, especially compared to $\vec d = [0,0,0], [1,1,1]$. The reason for this is that $\vec d = [0,1,1]$ it squishes the underlying grid in an 'awkward' direction, such that points which for $\vec d = 0$ lead to the asymptote spread out and generate others. 
 
 
 
