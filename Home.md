@@ -37,22 +37,23 @@ Qualitatively, if the magnitude of this function is very big then the two partic
 
 $$
  Z^{\vec{d}}(q^2, mL) = \frac{1}{\sqrt{4\pi}}
-\, \lim_{\alpha \to 0^+} \,  \left ( \sum_{\vec{r} \in \mathbb Z ^3}  - \; \mathcal{P}  \int {d}^3 \vec{r} \right ) \frac{e^{-\alpha \left( \Gamma^2(\vec r \vert q^2, \vec d, mL) - x \right)}}{\Gamma^2(\vec r \vert q^2, \vec d, mL) - x} \;,
+\, \lim_{\alpha \to 0^+} \,  \left ( \sum_{\vec{r} \in \mathbb Z ^3}  -  \mathcal{P}  \int {d}^3 \vec{r} \right ) \frac{e^{-\alpha \left( \Gamma^2(\vec r \vert q^2, \vec d, mL) - x \right)}}{\Gamma^2(\vec r \vert q^2, \vec d, mL) - x} ,
 $$
 
-This function is quite complitcated, describing what each varible does, though interesting, would distract from the main point. I have included an explaination of the entire equation at the end of the document. These are the key aspects of this equation:
+This is quite a lot, the key aspects of this equation are:
 
 1) We are summing over a variable called $\vec r$ which represents a vector from some origin to each vertex in a grid. We assume this grid to go on forever, although related to the spatial grid from the computation it is different.
-2) The function $\Gamma^2$ distorts this grid if the total momentum $\vec d$ is not equal to zero. If zero, we just get our original grid back.
+2) The function $\Gamma$ distorts this grid if the total momentum $\vec d$ is not equal to zero. If zero, we just get our original grid back. $\Gamma^2$ then returns the squared magnitude of the new vectors in the grid.
 3) The variable $\alpha$ and the integral need to be in the above expression since otherwise the function would never settle at a single value. 
 
 The function takes a beatiful form when we graph Zeta vs. the $q^2$.
 
 ![zeta](https://github.com/rc33051/MPhys-Code/assets/31829206/ab9eaa6f-711a-434c-ad40-a3d62fae41ee)
 
+In this image, the dashed, black lines mark the asymptotes of the function (where the function shoots off the image) and the red lines where the function equals zero, i.e. the unitary points. We picked four different values for the total momentum $\vec d$.
 
-In this image, we picked four different values for the total momentum $\vec d$. For $\vec d = 0$ we have the unshifted, original function and it takes a very simple form. For other values of $\vec d$ we see that the asymptotes (where the function shoots off the image) that represent the non-interacting points are shifted quite chaotically. This comes from the fact that the lattice itself is shifted in these cases. 
-On the graph, the dashed, black lines mark the asymptotes of the function and the red lines where the function equals zero, i.e. the unitary points. 
+Crucially, we notice that the asymptotes in Zeta arise because of its denominator. When $q^2$ is close to a value of $\Gamma^2$, then the magnitude of the fraction becomes very large; we have an asymptote at $\Gamma^2 = q^2$. Since $\Gamma$ could be seen as a transformation of the underlying grid, we can thus recognise that each point in the shifted gird generates an asymptote!
+
 
 ## The Unitary Points
 
@@ -91,7 +92,7 @@ For $\vec{d} = [1,1,1]$:
 https://github.com/rc33051/MPhys-Code/assets/31829206/f08b57cf-07d4-4369-9ef2-3dcf5a6e5310
 
 
-Even though we hear the same amount of 'beeps' in each video, they vary in length from 8-22 seconds. Especially for $\vec d=[0,1,1]$ we conclude that the asymptotes are bunched up, and arranged rather chaotically, especially compared to $\vec d = [0,0,0], [1,1,1]$. The reason for this is that $\vec d = [0,1,1]$ it squishes the underlying grid in an 'awkward' direction, such that points which for $\vec d = 0$ lead to the asymptote spread out and generate others. 
+Even though we hear the same amount of 'beeps' in each video, they vary in length from 8-22 seconds. Especially for $\vec d=[0,1,1]$ we see that the asymptotes are bunched up, and arranged rather chaotically, especially compared to $\vec d = [0,0,0], [1,1,1]$. The reason for this is that $\vec d = [0,1,1]$ it squishes the underlying grid in an 'awkward' direction, such that points which for $\vec d = 0$ lead to the same asymptote spread out and generate others. 
 
 
 
