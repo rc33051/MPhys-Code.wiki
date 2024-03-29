@@ -105,9 +105,7 @@ However, we have not considered the other terms in the Lüscher Quantisation, wh
 To successfully apply perturbation theory to the unitary point, we also need precise values of the unitary points. There is only a numerical approach to this, and in my project I found the zeros depicted above to a precision 7 decimal places. 
 Additionally, since we need to expand zeta to do perturbation theory, I also had to find the value of the derivatives to high precision at those unitary points. I found a general expression for an arbitrary number of derivatives.
 
-## Conclusion
 
-So, these are roughly the contents of my dissertation. It sits at the intersection of theoretical/computational nuclear physics and the experiment and gives 
 ## Appendix: Some more equations
 
 
@@ -121,9 +119,7 @@ E = \sqrt{4\left( \frac{2\pi}{L} q\right)^2 +   \left( \frac{2\pi}{L} \vert \vec
 $$
 
 The Lorentz factor is given by:
-$$
-\gamma(q^2, \vec d, mL) =  \sqrt{1 +  \frac{\vert\vec d\vert^2}{4q^{2}+\left(\frac{mL}{\pi}\right)^2}}
-$$
+$$\gamma(q^2, \vec{d}, mL) =  \sqrt{1 +  \frac{\vert\vec{d}\vert^2}{4q^{2}+\left(\frac{mL}{\pi}\right)^2}}$$
 
 And finally:
 $$\Gamma^2(\vec{r} \vert q^2, \vec{d}, mL)\equiv \frac{1}{\gamma(q, \vec{d}, mL)^2}\left(\! \frac{\vec{r} \cdot \vec{d}}{\vert \vec{d} \vert}  + \frac{\vert \vec{d} \vert}{2}\right)^2 + \bigg( \vec r - \frac{\vec{r} \cdot \vec d}{  \vert \vec{d} \vert^2} \, \vec{d} \bigg  ) \,,$$
