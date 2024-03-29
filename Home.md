@@ -73,7 +73,11 @@ On the graph, the dashed, black lines mark the asymptotes of the function and th
 
 ## The Unitary Points
 
-Although it is relatively simple to find the asymptotes of Zeta, the zeros of the function have to be found 
+Although it is relatively simple to find the as
+
+https://github.com/rc33051/MPhys-Code/assets/31829206/8c24345d-7ef4-4252-91c9-c3a4470e8512
+
+ymptotes of Zeta, the zeros of the function have to be found 
 
 
 For $\vec{d} = [0,0,0]$:
