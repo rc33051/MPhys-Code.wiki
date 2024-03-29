@@ -34,7 +34,7 @@ Before we get into the details of the Zeta function $Z$, it is good to see that 
 
 ## What is Zeta?
 
-$ Z^{\vec{d}} (q^2, mL)$ in the equation above is known as the Lüscher Zeta function. It is a generalised form of the trigonometric tangent function and is interesting in its own right, but it is essential in QCD. 
+$Z^{\vec{d}} (q^2, mL)$ in the equation above is known as the Lüscher Zeta function. It is a generalised form of the trigonometric tangent function and is interesting in its own right, but it is essential in QCD. 
 
 Qualitatively, if the magnitude of this function is very big, then the two particles in the system are only weakly interacting; if it is small, the two particles are loosely binding to each other and interacting very strongly. In my Master's project, I investigated the point of maximum interaction, where Zeta is 0, also known as the unitary point. The Zeta function can be written as:
 
